@@ -2,9 +2,9 @@
 
 Economics major(finance and banking focus)turning data into financial decisions. I build analytics projects that answer real business questions.
 ## Tools
-**SQL**joins, CTEs, window functions,aggregations,window functions,CASE logic
-**EXCEL**pivot tables,variance analysis,scenario analysis,financial models
-**POWER BI**Power Query,data modeling,dax measures,executive dashboards
+**SQL** joins, CTEs, window functions,aggregations,window functions,CASE logic
+**EXCEL** pivot tables,variance analysis,scenario analysis,financial models
+**POWER BI** Power Query,data modeling,dax measures,executive dashboards
 
 ## Featured projects
 Telco churn analysis(SQL,Excel,Power BI):coming soon
