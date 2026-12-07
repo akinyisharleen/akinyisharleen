@@ -7,7 +7,7 @@ Economics major(finance and banking focus)turning data into financial decisions.
 **POWER BI** Power Query,data modeling,dax measures,executive dashboards
 
 ## Featured projects
-Telco churn analysis(SQL,Excel,Power BI):coming soon
+Telco churn analysis(SQL,Excel,Power BI)
 
 
 ## Looking for
